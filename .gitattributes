@@ -1,0 +1,6 @@
+weather/linux/** linguist-generated
+weather/windows/** linguist-generated
+weather/macos/** linguist-generated
+weather/ios/Runner/** linguist-generated=false
+**/GeneratedPluginRegistrant.* linguist-generated
+**/*.g.dart linguist-generated
