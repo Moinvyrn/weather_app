@@ -2,11 +2,11 @@
 
 A small Flutter weather app: it finds your city from GPS and shows the current temperature and conditions with a matching Lottie animation.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![OpenWeatherMap](https://img.shields.io/badge/API-OpenWeatherMap-EB6E4B)
-![Platform](https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+![Flutter](.github/badges/flutter.svg)
+![Dart](.github/badges/dart.svg)
+![OpenWeatherMap](.github/badges/api-openweathermap.svg)
+![Platform](.github/badges/platform-android.svg)
+![License: MIT](.github/badges/license-mit.svg)
 
 <p align="center">
   <img src="docs/media/demo.gif" alt="Hello Weather demo: time-of-day greeting, today view and multi-day forecast" width="720">
